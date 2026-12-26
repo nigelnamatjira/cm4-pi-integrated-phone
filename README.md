@@ -24,8 +24,11 @@ Time to get the display and desktop environment running! I recommend using the K
 - Update the _/boot/firmware/config.txt_ file by adding the following line in the _\[CM4\]_ section: ```dtoverlay=vc4-kms-dsi-waveshare-panel,6_25_inch```  
 - Power off your RPi and disconnect any HDMI cables.  
 - Connect your display via the DSI ribbon cable to the DSI port on the Nano Base Board and also connect the 5V and GND from the display to the RPi 5V and GND ports.  
-- Power up your RPi. It should now boot up into a lovely GUI on your touchscreen!
+- Power up your RPi. It should now boot up into a lovely GUI on your touchscreen!  
 If there are any blank screen issues, I recommend troubleshooting with info on the [Waveshare touchscreen](https://www.waveshare.com/wiki/6.25inch_DSI_LCD) wiki.
+
+## Optional: log2ram
+To ease up on wearing out your SD card with writes from the many system logs that are generated, I recommend installing ```log2ram```. You can do this using instructions on their [Github page](https://github.com/azlux/log2ram).
 
 ## Hardware used
 
