@@ -24,9 +24,11 @@ Time to get the display and desktop environment running! I recommend using the K
 - Download the blob directly with ```wget https://files.waveshare.com/upload/4/41/CM4_dt_blob.7z```. If that link is broken, I have also included it in the [Binaries](Binaries) folder.  
 - Unzip it with ```7z x CM4_dt_blob.7z -O./CM4_dt_blob```.  
 - Move the file ```dt-blob0.bin``` to the _boot_ directory: ```sudo cp dt-blob0.bin /boot```.  
-- Update the _/boot/firmware/config.txt_ file by adding the following line in the _\[CM4\]_ section: ```dtoverlay=vc4-kms-dsi-waveshare-panel,6_25_inch```.  
+- Update the _/boot/firmware/config.txt_ file by adding the following line in the _\[CM4\]_ section: ```dtoverlay=vc4-kms-dsi-waveshare-panel,6_25_inch```.
+
+Adding the touchscreen:  
 - Power off your RPi and disconnect any HDMI cables.  
-- Connect your display via the DSI ribbon cable to the DSI port on the Nano Base Board and also connect the 5V and GND from the display to the RPi 5V and GND ports.  
+- Connect your display via the DSI cable to the DSI port on the Nano Base Board and also connect the 5V and GND from the display to the RPi 5V and GND ports.  
 - Power up your RPi. It should now boot up into a lovely GUI on your touchscreen! At this stage I like to mess with display settings to make it feel right (e.g. increasing the size of the top status bar).
 
 If there are any blank screen issues, I recommend troubleshooting with the [Waveshare touchscreen](https://www.waveshare.com/wiki/6.25inch_DSI_LCD) wiki.
@@ -58,6 +60,21 @@ If successful, you should see a new device appear! Otherwise, troubleshoot with 
 - Test recording capability with the following:  
   - Record some sound with: ```arecord -D pipewire -c1 -r 48000 -f S32_LE -t wav -V mono -v test_mic.wav```.  
   - Play it back with media player (e.g. VLC).
+
+## Camera setup
+Let's give your RPi some eyes!
+- Update the _/boot/firmware/config.txt_ with the following:  
+  - Adding ```dtoverlay=imx708,cam0```.  
+  - Remove/comment out ```camera_auto_detect=1```.  
+- Power off RPi.  
+- Connect your camera to the Nano Base Board via the camera's CSI cable.  
+- Power up RPi.  
+- Install the camera programs: ```sudo apt install libcamera-apps```  
+
+Test camera functionality with:
+- A 10s video: ```rpicam-vid -t 10s --codec libav -o test.mp4```  
+- A photo: ```rpicam-jpeg -o test.jpg```
+
 
 ## Hardware used
 
