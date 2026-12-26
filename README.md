@@ -1,6 +1,10 @@
+## Summary  
+This document is meant to serve as guidelines on building your own smartphone, not an exhaustive walkthrough. It also assumes familiarity with Raspberry Pi and linux, there is already lots of great guides that walk through many actions described here.  
+Feel free to deviate from what is described below, I hope that this breakdown helps demystify what is necessary for a smartphone.
+
 # Contents  
 [Main hardware](#main-hardware)  
-[Setting up your Pi](#setting-up-your-pi)
+[In the beginning...](#in-the-beginning)
 
 ## Main hardware
 
@@ -13,13 +17,13 @@ SIMCOM SIM7600E-H 4G (use the appropriate modem variant for your region)
 Antenna
 ### Camera  
 Raspberry Pi Camera Module 3 (SC0872)
-### Screen  
+### Touchscreen  
 Waveshare 6.25inch DSI LCD
 ### Speaker  
 Adafruit I2S 3W Class D Amplifier (MAX98357A)  
 4 Ohm, 2.5W speaker
 ### Microphone  
-Adafruit I2S (MEMSSPH0645LM4H)
+Adafruit I2S breakout (MEMSSPH0645LM4H)
 ### Power  
 Witty Pi 4 L3V7  
 5000mAH battery
@@ -27,6 +31,22 @@ Witty Pi 4 L3V7
 Wires  
 Buttons  
 Fingers
-## Setting up your Pi  
-Use the Raspberry Pi Imager to load Raspbian Lite onto your SD card
-
+## In the beginning...  
+On the first day we set up the base system!  
+Load Raspbian Lite onto your SD card for the Pi. This way you won't have an unused desktop environment taking up space.  
+Join the CM4 and the Waveshare Nano Base Board, power it up.  
+Connect it to a display and a keyboard (unless you are going to initially connect via SSH).  
+Check and run any ```apt``` updates.
+## Don't diss my play
+Time to get the display and desktop environment running! I recommend using the KDE Plasma Mobile desktop environment. It comes with a very touch/gesture friendly interface.  
+Install Plasma Mobile with additional phone apps: ```sudo apt-get install plasma-mobile plasma-mobile-phone sddm lightdm```.  
+Run `raspi-config` and set the system to boot into the GUI. I include ```lightdm``` in the command above because I found I could not successfully select the _GUI_ option without it.  
+Now we need to add a binary blob so the Nano Base Board can pass through the DSI connection to the RPi.  
+Download the blob directly with ```wget https://files.waveshare.com/upload/4/41/CM4_dt_blob.7z```. If that link is broken, I have also included it in the [Binaries](Binaries) folder.  
+Unzip it with ```7z x CM4_dt_blob.7z -O./CM4_dt_blob```.  
+Move the file ```dt-blob0.bin``` to the _boot_ directory: ```cp dt-blob0.bin /boot```.  
+Update the _/boot/firmware/config.txt_ file by adding the following line in the _\[CM4\]_ section: dtoverlay=vc4-kms-dsi-waveshare-panel,6_25_inch  
+Power off your RPi and disconnect any HDMI cables.  
+Connect your display via the DSI ribbon cable to the DSI port on the Nano Base Board and also connect the 5V and GND from the display to the RPi 5V and GND ports.  
+Power up your RPi. It should now boot up into a lovely GUI on your touchscreen!
+If there are any blank screen issues, I recommend troubleshooting with info on the [Waveshare touchscreen](https://www.waveshare.com/wiki/6.25inch_DSI_LCD) wiki.
