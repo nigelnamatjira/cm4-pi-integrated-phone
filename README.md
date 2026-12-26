@@ -5,6 +5,7 @@ Feel free to deviate from what is described below, I hope that this breakdown he
 # Contents  
 [In the beginning...](#in-the-beginning)  
 [GUI and touchscreen setup](#gui-and-touchscreen-setup)  
+[Optional: log2ram](#optional-log2ram)
 [Hardware used](#hardware-used)  
 
 ## In the beginning...  
@@ -26,10 +27,10 @@ Time to get the display and desktop environment running! I recommend using the K
 - Connect your display via the DSI ribbon cable to the DSI port on the Nano Base Board and also connect the 5V and GND from the display to the RPi 5V and GND ports.  
 - Power up your RPi. It should now boot up into a lovely GUI on your touchscreen!
 
-If there are any blank screen issues, I recommend troubleshooting with info on the [Waveshare touchscreen](https://www.waveshare.com/wiki/6.25inch_DSI_LCD) wiki.
+If there are any blank screen issues, I recommend troubleshooting with the [Waveshare touchscreen](https://www.waveshare.com/wiki/6.25inch_DSI_LCD) wiki.
 
 ## Optional: log2ram
-Your system is continuously writing new data to logfiles which can wear out SD cards quicker than desirable. To help with this, I recommend installing ```log2ram```. You can do this using instructions on their [Github page](https://github.com/azlux/log2ram).
+Your system is continuously writing new data to logfiles which can wear out SD cards quicker than you might expect. To help with this, I recommend installing ```log2ram```. You can do this using their instructions on the [Github page](https://github.com/azlux/log2ram).
 
 ## Hardware used
 
