@@ -1,8 +1,8 @@
 # Contents
 
-Main hardware (#main-hardware)
+[Main hardware](#main-hardware)
 
-Setting up your Pi (#setting-up-your-pi)
+[Setting up your Pi](#setting-up-your-pi)
 
 
 ## Main hardware
