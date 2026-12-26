@@ -9,6 +9,7 @@ Feel free to deviate from what is described below, I hope that this breakdown he
 [Speaker setup](#speaker-setup)  
 [Microphone setup](#microphone-setup)  
 [Camera setup](#camera-setup)  
+[Cellular setup](#cellular-setup)  
 # Specs  
 [Hardware used](#hardware-used)  
 
@@ -81,7 +82,7 @@ Test camera functionality with:
 Converting your RPi from a "smart" to a "smartphone".  
 - Connect the modem to the Nano Base Board by the USB port.
 
-Management of the modem should be mostly taken care of by software installed earlier. But you may need to set up the APN and the MMS (image messages, as opposed to text messages a.k.a SMS).  
+Management of the modem should be mostly taken care of by software installed earlier. But you may need to set up the APN (for cellular data) and the MMS (image messaging) settings.  
   - Your SIM provider have a website documenting:  
     - Their public APN address.  
     - The MMSC settings for MMS.  
