@@ -72,11 +72,11 @@ Let's give your RPi some eyes!
 - Power off RPi.  
 - Connect your camera to the Nano Base Board via the camera's CSI cable.  
 - Power up RPi.  
-- Install the camera programs: ```sudo apt install libcamera-apps```  
+- Install the camera programs: ```sudo apt install libcamera-apps```.  
 
 Test camera functionality with:
-- A 10s video: ```rpicam-vid -t 10s --codec libav -o test.mp4```  
-- A photo: ```rpicam-jpeg -o test.jpg```
+- A 10s video: ```rpicam-vid -t 10s --codec libav -o test.mp4```.  
+- A photo: ```rpicam-jpeg -o test.jpg```.
 
 ## Cellular setup
 Converting your RPi from a "smart" to a "smartphone".  
