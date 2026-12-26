@@ -6,6 +6,8 @@ Feel free to deviate from what is described below, I hope that this breakdown he
 [In the beginning...](#in-the-beginning)  
 [GUI and touchscreen setup](#gui-and-touchscreen-setup)  
 [Optional: log2ram](#optional-log2ram)  
+[Speaker setup](#speaker-setup)  
+[Microphone setup](#microphone-setup)  
 [Hardware used](#hardware-used)  
 
 ## In the beginning...
@@ -54,8 +56,8 @@ Adding in a microphone so your RPi can hear you.
 If successful, you should see a new device appear! Otherwise, troubleshoot with the Adafruid guide above.  
 
 - Test recording capability with the following:  
-  - Record some sound with: ```arecord -D pipewire -c1 -r 48000 -f S32_LE -t wav -V mono -v test_mic.wav```  
-  - Play it back with media player (e.g. VLC)
+  - Record some sound with: ```arecord -D pipewire -c1 -r 48000 -f S32_LE -t wav -V mono -v test_mic.wav```.  
+  - Play it back with media player (e.g. VLC).
 
 ## Hardware used
 
