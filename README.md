@@ -57,7 +57,7 @@ Adding in a microphone so your RPi can hear you.
   - If this setting was not present, add it and reboot the RPi.  
 - Test connectivity with: ```arecord -l```.
 
-If successful, you should see a new device appear! Otherwise, troubleshoot with the Adafruid guide above.  
+If successful, you should see a new device appear! Otherwise, troubleshoot with the Adafruit guide above.  
 
 - Test recording capability with the following:  
   - Record some sound with: ```arecord -D pipewire -c1 -r 48000 -f S32_LE -t wav -V mono -v test_mic.wav```.  
