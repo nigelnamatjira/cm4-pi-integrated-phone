@@ -2,13 +2,14 @@
 This document is meant to serve as guidelines on building your own smartphone, not an exhaustive walkthrough. It also assumes familiarity with Raspberry Pi and linux, there is already lots of great guides that walk through many actions described here.  
 Feel free to deviate from what is described below, I hope that this breakdown helps demystify what is necessary for a smartphone.
 
-# Contents  
+# Guides  
 [In the beginning...](#in-the-beginning)  
 [GUI and touchscreen setup](#gui-and-touchscreen-setup)  
 [Optional: log2ram](#optional-log2ram)  
 [Speaker setup](#speaker-setup)  
 [Microphone setup](#microphone-setup)  
 [Camera setup](#camera-setup)  
+# Specs  
 [Hardware used](#hardware-used)  
 
 ## In the beginning...
