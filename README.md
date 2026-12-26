@@ -20,7 +20,7 @@ On the first day we set up the base system!
 - Check and run any ```apt``` updates.
 ## GUI and touchscreen setup
 Time to get the display and desktop environment running! I recommend using the KDE Plasma Mobile desktop environment. It comes with a very touch/gesture friendly interface.  
-- Install Plasma Mobile with additional phone apps: ```sudo apt-get install plasma-mobile plasma-mobile-phone sddm lightdm```.  
+- Install Plasma Mobile with additional phone apps: ```sudo apt install plasma-mobile plasma-mobile-phone sddm lightdm```.  
 - Run `sudo raspi-config` and set the system to boot into the GUI. I include ```lightdm``` in the command above because I found I could not successfully select the _GUI_ option without it.  
 - Now we need to add a binary blob so the Nano Base Board can pass through the DSI connection to the RPi.  
 - Download the blob directly with ```wget https://files.waveshare.com/upload/4/41/CM4_dt_blob.7z```. If that link is broken, I have also included it in the [Binaries](Binaries) folder.  
@@ -76,6 +76,16 @@ Let's give your RPi some eyes!
 Test camera functionality with:
 - A 10s video: ```rpicam-vid -t 10s --codec libav -o test.mp4```  
 - A photo: ```rpicam-jpeg -o test.jpg```
+
+## Cellular setup
+Converting your RPi from a "smart" to a "smartphone".  
+- Connect the modem to the Nano Base Board by the USB port.
+
+Management of the modem should be mostly taken care of by software installed earlier. But you may need to set up the APN and the MMS (image messages, as opposed to text messages a.k.a SMS).  
+  - Your SIM provider have a website documenting:  
+    - Their public APN address.  
+    - The MMSC settings for MMS.  
+  - If updating the settings doesn't give you connectivity straight away, you may need to reboot your RPi.  
 
 
 ## Hardware used
