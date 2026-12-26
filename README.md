@@ -8,6 +8,7 @@ Feel free to deviate from what is described below, I hope that this breakdown he
 [Optional: log2ram](#optional-log2ram)  
 [Speaker setup](#speaker-setup)  
 [Microphone setup](#microphone-setup)  
+[Camera setup](#camera-setup)  
 [Hardware used](#hardware-used)  
 
 ## In the beginning...
