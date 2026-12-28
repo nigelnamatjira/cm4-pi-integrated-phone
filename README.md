@@ -1,6 +1,6 @@
 ## Summary  
 This document is meant to serve as guidelines on building your own smartphone, not an exhaustive walkthrough. It also assumes familiarity with Raspberry Pi and linux, there is already lots of great guides that walk through many actions described here.  
-Feel free to deviate from what is described below, I hope that this breakdown helps demystify what is necessary for a smartphone.
+Feel free to deviate from what is described below, I hope that this breakdown helps demystify what is necessary for a smartphone. Especially since the only physical skills needed are basic soldering and _maybe_ design if you want a fancy case.
 
 # Guides  
 [In the beginning...](#in-the-beginning)  
@@ -95,8 +95,9 @@ _Work in progress_
 Currently planning on using a Witty Pi 4 L3V7 with a 6000mAH battery  
 
 ## Recommended additional programs
-- Dolphin: The standard file explorer  
-- Gwenview: A simple image viewer with convenient editing tools  
+- Dolphin: The standard file explorer. Download from ```apt```.  
+- Gwenview: A simple image viewer with convenient editing tools. Download from ```apt```.  
+- Pi Camera GUI: A Python script that can run as a camera program. [Download it here](https://github.com/jackyu412/pi-camera-gui).
 
 ## Hardware used
 
