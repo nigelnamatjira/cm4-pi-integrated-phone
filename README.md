@@ -17,7 +17,7 @@ Feel free to deviate from what is described below, I hope that this breakdown he
 
 ## In the beginning...
 On the first day we set up the base system!  
-- Load Raspbian Lite onto your SD card for the Pi. This way you won't have an unused desktop environment taking up space.  
+- Load Raspbian Lite onto your SD card for the Pi. Using the "Lite" variant you won't have an unused desktop environment taking up space.  
 - Join the CM4 and the Waveshare Nano Base Board, power it up.  
 - Connect it to a display and a keyboard (unless you are going to initially connect via SSH).  
 - Check and run any ```apt``` updates.
@@ -44,7 +44,7 @@ Your system is continuously writing new data to logfiles which can wear out SD c
 ## Speaker setup
 Now to add a speaker and make some noise!  
 - Wire up the speaker as described in the [Adafruit guide](https://learn.adafruit.com/adafruit-max98357-i2s-class-d-mono-amp/raspberry-pi-wiring).  
-- Update the _/boot/firmware/config.txt_ with the following:  
+- Update the _/boot/firmware/config.txt_ file with the following:  
   - Adding ```dtoverlay=googlevoicehat-soundcard```.  
   - Remove/comment out ```dtparam=audio=on```.  
 - Reboot the RPi.  
@@ -56,7 +56,7 @@ Try it out with a music video or ```speaker-test -D pipewire -c1```.
 ## Microphone setup
 Adding in a microphone so your RPi can hear you.  
 - Wire up the microphone as described in the [Adafruit guide](https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test).  
-- Ensure the _/boot/firmware/config.txt_ has the following setting: ```dtoverlay=googlevoicehat-soundcard```.  
+- Ensure the _/boot/firmware/config.txt_ file has the following setting from above: ```dtoverlay=googlevoicehat-soundcard```.  
   - If this setting was not present, add it and reboot the RPi.  
 - Test connectivity with: ```arecord -l```.
 
@@ -68,7 +68,7 @@ If successful, you should see a new device appear! Otherwise, troubleshoot with 
 
 ## Camera setup
 Let's give your RPi some eyes!
-- Update the _/boot/firmware/config.txt_ with the following:  
+- Update the _/boot/firmware/config.txt_ file with the following:  
   - Adding ```dtoverlay=imx708,cam0```.  
   - Remove/comment out ```camera_auto_detect=1```.  
 - Power off RPi.  
