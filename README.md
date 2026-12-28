@@ -96,7 +96,7 @@ Currently planning on using a Witty Pi 4 L3V7 with a 6000mAH battery
 
 ## Recommended additional programs
 - Dolphin: The standard file explorer  
-- Gwenview: For image viewing  
+- Gwenview: A simple image viewer with convenient editing tools  
 
 ## Hardware used
 
@@ -123,3 +123,6 @@ Witty Pi 4 L3V7
 Wires  
 Buttons  
 Fingers
+
+## Disclaimer  
+This mad idea was my own, which should perhaps be a warning.
