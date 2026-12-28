@@ -10,6 +10,8 @@ Feel free to deviate from what is described below, I hope that this breakdown he
 [Microphone setup](#microphone-setup)  
 [Camera setup](#camera-setup)  
 [Cellular setup](#cellular-setup)  
+[Power management](#power-management)  
+[Recommended additional programs](#recommended-additional-programs)  
 # Specs  
 [Hardware used](#hardware-used)  
 
@@ -88,6 +90,13 @@ Management of the modem should be mostly taken care of by software installed ear
     - The MMSC settings for MMS.  
   - If updating the settings doesn't give you connectivity straight away, you may need to reboot your RPi.  
 
+## Power management
+_Work in progress_  
+Currently planning on using a Witty Pi 4 L3V7 with a 6000mAH battery  
+
+## Recommended additional programs
+- Dolphin: The standard file explorer  
+- Gwenview: For image viewing  
 
 ## Hardware used
 
@@ -109,7 +118,7 @@ Adafruit I2S 3W Class D Amplifier (MAX98357A)
 Adafruit I2S breakout (MEMSSPH0645LM4H)
 ### Power  
 Witty Pi 4 L3V7  
-5000mAH battery
+6000mAH battery
 ### Misc.  
 Wires  
 Buttons  
