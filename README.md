@@ -97,7 +97,10 @@ Currently planning on using a Witty Pi 4 L3V7 with a 6000mAH battery
 ## Recommended additional programs
 - Dolphin: The standard file explorer. Download from ```apt```.  
 - Gwenview: A simple image viewer with convenient editing tools. Download from ```apt```.  
-- Pi Camera GUI: A Python script that can run as a camera program. [Download it here](https://github.com/jackyu412/pi-camera-gui).
+- Pi Camera GUI: A Python script that can run as a camera program. [Download it here](https://github.com/jackyu412/pi-camera-gui).  
+- Flatpak to easily install:  
+   - Signal  
+   - WhatsApp (Whatsie)  
 
 ## Hardware used
 
